@@ -1,10 +1,4 @@
-# ── Dados (regenerados pelo pipeline) ────────────────────────────────────────
-# Ignora o conteúdo das pastas, mas não as pastas em si,
-# para que os .gitkeep sejam rastreados (exceções dentro de dir/ ignorado não funcionam no git)
-data/raw/*
-data/processed/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
+# Dados versionados — incluídos no repositório para reprodutibilidade
 
 # ── Python ────────────────────────────────────────────────────────────────────
 __pycache__/
